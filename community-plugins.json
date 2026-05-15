@@ -25436,5 +25436,12 @@
     "author": "Anatolii Kmetiuk",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Reveals every dot-prefixed hidden file and folder in the Obsidian file explorer.",
     "repo": "anatoliykmetyuk/show-all-hidden-files"
+  },
+  {
+    "id": "ielts-dictation-test",
+    "name": "IELTS Dictation Test",
+    "author": "He Tongxue",
+    "description": "This plugin has not been manually reviewed by Obsidian staff. Render vocabulary dictation tests from Markdown code blocks with audio, free typing, auto grading, saved results, and mistake-book capture.",
+    "repo": "Wen069/obsidian-ielts-dictation-test"
   }
 ]
